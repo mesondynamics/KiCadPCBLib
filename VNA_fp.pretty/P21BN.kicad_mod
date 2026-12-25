@@ -3,27 +3,29 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "0201 Broadband Microwave DC-Block Capacitor (Knowles P21BN / Passive Plus 0201BB104KW160 / AVX 550Z), centered at (0,0), matched to 13mil Surface CPWG 1B with 0.150mm center mask dam")
+	(tags "Capacitor RF Broadband DC-Block 0201 P21BN 0201BB 40GHz CPWG")
 	(property "Reference" "REF**"
-		(at 0 -0.9 0)
+		(at 0 -0.75 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "5beecde0-f795-48b1-9630-0cbec73c88ff")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.1)
+				(size 0.5 0.5)
+				(thickness 0.08)
 			)
 		)
 	)
 	(property "Value" "P21BN"
-		(at 0 1 0)
+		(at 0 0.75 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "595c27ee-19e3-4d98-9ee8-8d0f0741d493")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.08)
 			)
 		)
 	)
@@ -35,12 +37,12 @@
 		(uuid "7369d7a3-d53f-49e9-84b5-76264c603676")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.08)
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "0201 Broadband RF DC-Block Capacitor matched to 0.3302mm (13mil) CPWG"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -48,22 +50,16 @@
 		(uuid "9fca7db7-a702-4bcd-a332-ba1f6ec17505")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.08)
 			)
 		)
 	)
 	(attr smd)
-	(stackup
-		(layer "F.Cu")
-		(layer "B.Cu")
-		(layer "In1.Cu")
-		(layer "In2.Cu")
-	)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
-		(start -0.725 -0.35)
-		(end 0.675 0.35)
+		(start -0.57 -0.32)
+		(end 0.57 0.32)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -73,10 +69,10 @@
 		(uuid "2411d36d-dfb9-4804-a408-e14c1d4feed3")
 	)
 	(fp_rect
-		(start -0.325 -0.15)
-		(end 0.275 0.15)
+		(start -0.29 -0.155)
+		(end 0.29 0.155)
 		(stroke
-			(width 0.1)
+			(width 0.04)
 			(type solid)
 		)
 		(fill no)
@@ -84,54 +80,30 @@
 		(uuid "695ae51b-2a8c-4fc1-b676-e06aa6e15a23")
 	)
 	(fp_text user "${REFERENCE}"
-		(at -0.2 -0.53 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "7ab16c77-06dd-4aa6-959b-90d2e8660dc7")
 		(effects
 			(font
-				(size 0.25 0.25)
-				(thickness 0.04)
+				(size 0.22 0.22)
+				(thickness 0.035)
 			)
 		)
-	)
-	(fp_text user "${REFERENCE}"
-		(at 0 2.5 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "593e044d-4c98-4703-bfb8-7c943e123ab5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(pad "" smd roundrect
-		(at -0.37 0)
-		(size 0.318 0.36)
-		(layers "F.Paste")
-		(roundrect_rratio 0.25)
-		(uuid "b33d0b9a-fca0-47fe-ba5e-c71e948eee02")
-	)
-	(pad "" smd roundrect
-		(at 0.32 0)
-		(size 0.318 0.36)
-		(layers "F.Paste")
-		(roundrect_rratio 0.25)
-		(uuid "d68e2ec7-c0f2-4eae-86d4-ff89e7d29486")
 	)
 	(pad "1" smd roundrect
-		(at -0.345 0)
-		(size 0.46 0.4)
-		(layers "F.Cu" "F.Mask")
-		(roundrect_rratio 0.25)
+		(at -0.26 0)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(solder_mask_margin 0.025)
 		(uuid "cc4b1941-ea0c-4d64-9fd5-9fd91b4eed28")
 	)
 	(pad "2" smd roundrect
-		(at 0.295 0)
-		(size 0.46 0.4)
-		(layers "F.Cu" "F.Mask")
-		(roundrect_rratio 0.25)
+		(at 0.26 0)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(solder_mask_margin 0.025)
 		(uuid "5e61e2f6-1784-4f20-9c2b-2b24c58738b6")
 	)
 	(embedded_fonts no)

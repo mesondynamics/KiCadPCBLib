@@ -1,0 +1,177 @@
+(footprint "R_CH02016_FlipChip"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay Sfernice CH02016 Flip-Chip High-Frequency Thin-Film Resistor, 0.48x0.39mm, DC-70 GHz (Doc 53014)")
+	(tags "Resistor Thin-Film Microwave RF CH02016 02016 Flip-Chip 70GHz")
+	(property "Reference" "REF**"
+		(at 0 -0.62 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1ddd031e-ec28-50c8-bf88-4bd772808196")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Value" "18R"
+		(at 0 0.62 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d71130b6-d43e-5abf-ba58-e10ab4276e0f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.vishay.com/doc?53014"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "24ebdf6d-a253-53d3-8a69-30004b316935")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Description" "Vishay CH02016 DC-70 GHz Thin-Film Flip-Chip Resistor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fcb3c9f3-6e2b-524b-a339-6f3aa9898e31")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.16 -0.195)
+		(end 0.24 -0.195)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc4b9deb-4602-5dd2-9f61-b16116c2707b")
+	)
+	(fp_line
+		(start 0.24 -0.195)
+		(end 0.24 0.195)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3398a5c7-f719-52d1-87c5-7f15e2fcfcc3")
+	)
+	(fp_line
+		(start 0.24 0.195)
+		(end -0.24 0.195)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4820f6b-7221-58fa-bb60-9c6bd92ef640")
+	)
+	(fp_line
+		(start -0.24 0.195)
+		(end -0.24 -0.115)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed48bdfe-a4dd-5fe1-bc1e-a8842f886219")
+	)
+	(fp_line
+		(start -0.24 -0.115)
+		(end -0.16 -0.195)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ccfd4f4e-a3f1-5f53-bb79-9e110105ef81")
+	)
+	(fp_line
+		(start -0.38 -0.25)
+		(end 0.38 -0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6db3a421-035a-51ab-b227-39528911336d")
+	)
+	(fp_line
+		(start 0.38 -0.25)
+		(end 0.38 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "731fdfc2-f02a-5155-9cc8-4609fdeac34b")
+	)
+	(fp_line
+		(start 0.38 0.25)
+		(end -0.38 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f3cd245-ebbc-58ac-aa3c-234ab948fe4b")
+	)
+	(fp_line
+		(start -0.38 0.25)
+		(end -0.38 -0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6789a44-b3a8-59f9-acd2-a691528b3b6d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c29050fa-9014-5267-8db5-bfb41b10c9df")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.035)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.21 0)
+		(size 0.24 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.025)
+		(uuid "84259a68-6521-5e51-9aea-4fa06ef54857")
+	)
+	(pad "2" smd rect
+		(at 0.21 0)
+		(size 0.24 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.025)
+		(uuid "01ba46b9-a47e-5cff-87e1-b4b44a66e12d")
+	)
+	(embedded_fonts no)
+)
